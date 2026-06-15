@@ -1,0 +1,81 @@
+:root {
+    --disabled:  #1d3546;
+}
+
+.Deploy {
+    margin: 4rem auto;
+    padding-bottom: 60px;
+    width: 87vw;
+    height: 90vh;
+    color: #fff;
+    /* min-height: calc(100vh - (6rem + 4rem)); */
+    /* background-color: darkblue; */
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: aquamarine; */
+}
+
+
+.btn {
+    font-size: large;
+    width: max-content;
+    display: inline-block;
+    color: #4db5ff;
+    padding: 0.75rem 1.2rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    border: 1px solid #4db5ff;
+    transition: all 400ms ease;
+    background: transparent;
+}
+
+.btn:disabled {
+    color: var(--disabled);
+    border-color: var(--disabled);
+}
+
+.btn:hover {
+    background: #fff;
+    color: #1f1f38;
+    border-color: transparent;
+}
+
+.renderArea {
+    margin: 2rem auto;
+    min-height: 90%;
+    border: 2px solid blue;
+}
+
+.status {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn-container {
+    display: flex;
+    gap: 10px;
+}
+
+.center {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.m-10 {
+    margin-top: 5rem;
+}
+
+.ml-5 {
+    margin-left: 5px;
+}
+
+.text-center {
+    text-align: center;
+    margin: 30px 0 20px 0;
+}
